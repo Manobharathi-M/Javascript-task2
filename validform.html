@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+</head>
+<body>
+
+    <h2>Simple Form Validation</h2>
+
+    <form id="myForm">
+        <label>Name:</label><br>
+        <input type="text" id="name"><br><br>
+
+        <label>Email:</label><br>
+        <input type="text" id="email"><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="message"></p>
+
+    <script>
+        const form = document.getElementById("myForm");
+        const message = document.getElementById("message");
+
+        form.addEventListener("submit", function(event) {
+            event.preventDefault(); 
+
+            const nameValue = document.getElementById("name").value.trim();
+            const emailValue = document.getElementById("email").value.trim();
+
+            if (nameValue === "" || emailValue === "") {
+                message.innerText = "Please fill both Name and Email!";
+            } else {
+                message.innerText = "Form submitted successfully!";
+            }
+        });
+    </script>
+
+</body>
+</html>

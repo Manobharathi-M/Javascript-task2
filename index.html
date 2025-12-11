@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DOM Example</title>
+</head>
+<body style="font-family: Arial; padding: 20px;">
+
+  <p id="myPara" 
+     style="font-size: 20px; color: blue; padding: 10px; border: 1px solid #ccc; width: fit-content;">
+     This is the original paragraph text.
+  </p>
+
+  <button id="changeBtn" 
+          style="padding: 10px 20px; font-size: 16px; background: #4CAF50; color: white; border: none; border-radius: 5px; cursor: pointer;">
+    Change Text
+  </button>
+
+  <script>
+    const paragraph = document.getElementById("myPara");
+    const button = document.getElementById("changeBtn");
+    
+    button.addEventListener("click", function() {
+      paragraph.innerText = "The text has been changed successfully!";
+      paragraph.style.color = "green";
+    });
+  </script>
+
+</body>
+</html>
